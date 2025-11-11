@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rocket League Fan Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#" class="logo"><img src="assets/logo.png" alt="Rocket League Logo"></a>
+        <button class="nav-toggle" aria-label="Abrir menu">&#9776;</button>
+        <ul class="nav-menu">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#noticias">Notícias</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+    <div class="hero-content">
+        <h1>Rocket League</h1>
+        <p>O futebol com carros voadores que conquistou o mundo.</p>
+        <a href="#sobre" class="btn-primary">Saiba Mais</a>
+    </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+    <h2>Sobre o Jogo</h2>
+    <p>Rocket League combina futebol e corridas em partidas 3‑v‑3 intensas. 
+       Desde 2015 o título recebe atualizações constantes, modos competitivos,
+       eventos sazonais e muito mais.</p>
+
+    <div class="cards">
+        <article class="card">
+            <h3>Modos de Jogo</h3>
+            <p>Standard, Rumble, Dropshot, Hoops e Snow Day.</p>
+        </article>
+        <article class="card">
+            <h3>Plataformas</h3>
+            <p>PC, PS4/5, Xbox One/Series X|S e Nintendo Switch.</p>
+        </article>
+        <article class="card">
+            <h3>E‑Sports</h3>
+            <p>Ligas globais com prêmios milionários.</p>
+        </article>
+    </div>
+</section>
+
+<!-- NOTÍCIAS -->
+<section class="noticias" id="noticias">
+    <h2>Últimas Notícias</h2>
+
+    <!-- Simulação de cards de notícia -->
+    <div class="news-grid">
+        <article class="news-card">
+            <img src="https://via.placeholder.com/400x200?text=Evento+de+Outubro" alt="">
+            <h3>Evento de Outubro: Boosts Temporários</h3>
+            <p>Novos boosts serão lançados durante todo o mês com recompensas exclusivas.</p>
+            <a href="#" class="link">Leia mais →</a>
+        </article>
+
+        <article class="news-card">
+            <img src="https://via.placeholder.com/400x200?text=Patch+2025.03" alt="">
+            <h3>Patch 2025.03 – Balanceamento dos Carros</h3>
+            <p>A atualização traz ajustes nos atributos de velocidade e controle.</p>
+            <a href="#" class="link">Leia mais →</a>
+        </article>
+
+        <article class="news-card">
+            <img src="https://via.placeholder.com/400x200?text=Campeonato+Mundial" alt="">
+            <h3>Campeonato Mundial 2025 – Inscrições Abertas</h3>
+            <p>Times de todo o globo competirão por um prêmio de US$ 1 milhão.</p>
+            <a href="#" class="link">Leia mais →</a>
+        </article>
+    </div>
+</section>
+
+<!-- GALERIA -->
+<section class="galeria" id="galeria">
+    <h2>Galeria de Imagens</h2>
+
+    <!-- Carrossel simples -->
+    <div class="carousel">
+        <!-- As imagens são carregadas via JavaScript -->
+        <button class="carousel-btn prev">&#10094;</button>
+        <div class="carousel-track"></div>
+        <button class="carousel-btn next">&#10095;</button>
+    </div>
+
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+    <h2>Fale Conosco</h2>
+
+    <form id="contact-form">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" required>
+
+        <label for="email">E‑mail:</label>
+        <input type="email" id="email" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" rows="4" required></textarea>
+
+        <button type="submit" class="btn-primary">Enviar</button>
+    </form>
+
+    <p class="feedback hidden">✅ Mensagem enviada! Obrigado por entrar em contato.</p>
+</section>
+
+<footer>
+    © 2025 Rocket League Fan Site • Todos os direitos reservados.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
